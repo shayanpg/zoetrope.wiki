@@ -10,6 +10,8 @@
     * DEBUG <- True
     * DOWNLOAD_LOCAL
       * False if you have AWS S3 configured, True otherwise
+    * ZOE_SECRET_KEY
+      * generate a value using `django.core.management.utils.get_random_secret_key`
     * GMAIL_PASS
       * request from developer (include what OS you are running)
     * GOOGLE_SV_KEY
