@@ -5,7 +5,7 @@
 4. `virtualenv venv`
 5. `source venv/bin/activate` (Linux/MacOS) OR `source venv/Scripts/activate` (Windows)
 6. `pip3 install -r requirements.txt`
-    * if this fails, manually install relevant packages using pip (Django, django-crispy-forms, Pillow, Shapely, requests)
+    * if this fails, manually install relevant packages using pip (Django, django-crispy-forms, django-storages, Pillow, Shapely, requests)
 7. Create environment variables for each of the following (guide for macOS <a href='https://phoenixnap.com/kb/set-environment-variable-mac'>here</a>):
     * DEBUG <- True
     * DOWNLOAD_LOCAL
