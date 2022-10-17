@@ -7,7 +7,6 @@
 6. `pip3 install -r requirements.txt`
     * if this fails, manually install relevant packages using pip (Django, django-crispy-forms, django-storages, Pillow, Shapely, requests, boto3)
 7. Create environment variables for each of the following (guide for macOS <a href='https://phoenixnap.com/kb/set-environment-variable-mac'>here</a>):
-    * DEBUG <- True
     * DOWNLOAD_LOCAL
       * False if you have AWS S3 configured, True otherwise
     * ZOE_SECRET_KEY
