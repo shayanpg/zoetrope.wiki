@@ -1,4 +1,10 @@
-How to contribute to the project
+## How to contribute to the project
+
+### Adding a new Sampling Strategy
+1. Refer to `samplingstrategies/__init__.py` for a guide on adding new Sampling Strategies
+
+### General contribution guidelines
+1. Please commit your changes on a new branch and create a Pull Request. Do not merge your own changes without review.
 
 ## FAQ
 
